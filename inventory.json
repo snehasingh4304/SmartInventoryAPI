@@ -1,0 +1,28 @@
+[
+    {
+        "name": "copper rod",
+        "quantity": 67
+    },
+    [
+        {
+            "productID": "P001",
+            "ProductName": "Copper Rod",
+            "Stock": 120,
+            "Price": 500.0
+        },
+        {
+            "productID": "P002",
+            "ProductName": "Aluminium sheet",
+            "Stock": 80,
+            "Price": 800.0
+        }
+    ],
+    [
+        {
+            "productID": "P007",
+            "ProductName": "iron Rod",
+            "Stock": 128,
+            "Price": 890.0
+        }
+    ]
+]
